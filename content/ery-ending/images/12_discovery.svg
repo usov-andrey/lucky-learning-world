@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">discovery</title>
+  <desc id="desc">A magnifying glass revealing a cluster of eggs on a leaf</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M20 88Q23 31 107 24Q115 83 20 88Z" fill="#579464" stroke="#327f79" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M18 92l83-62" fill="none" stroke="#327f79" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="85" cy="52" r="23" fill="#d8e9ad" stroke="#557da2" stroke-width="3"/><ellipse cx="78" cy="48" rx="4" ry="5" fill="#fff8df"/><ellipse cx="88" cy="44" rx="4" ry="5" fill="#fff8df"/><ellipse cx="90" cy="54" rx="4" ry="5" fill="#fff8df"/><ellipse cx="80" cy="58" rx="4" ry="5" fill="#fff8df"/><path d="M102 69l23 24" fill="none" stroke="#557da2" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">discovery</text>
+</svg>

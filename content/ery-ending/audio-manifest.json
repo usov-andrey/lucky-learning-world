@@ -1,0 +1,80 @@
+{
+  "lessonId": "ery-ending",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-15%",
+  "approval": "Reuses the Sonia British female voice approved for TASK-008 on 2026-08-04, as required by DEVELOPMENT_RULES.md section 11.",
+  "words": [
+    {
+      "word": "gallery",
+      "definition": "A place where people can look at works of art."
+    },
+    {
+      "word": "pottery",
+      "definition": "Objects made by shaping clay and firing it until it becomes hard."
+    },
+    {
+      "word": "archery",
+      "definition": "The sport of shooting arrows from a bow at a target."
+    },
+    {
+      "word": "lottery",
+      "definition": "A draw in which chance decides which ticket wins a prize."
+    },
+    {
+      "word": "bravery",
+      "definition": "The courage to do something difficult or frightening."
+    },
+    {
+      "word": "slavery",
+      "definition": "A system in which people are treated as property and forced to work without freedom."
+    },
+    {
+      "word": "butchery",
+      "definition": "The work of cutting and preparing meat for sale."
+    },
+    {
+      "word": "scenery",
+      "definition": "The natural things you can see around you in a place."
+    },
+    {
+      "word": "bakery",
+      "definition": "A place where bread, cakes or pastries are made or sold."
+    },
+    {
+      "word": "delivery",
+      "definition": "The act of taking something to the person or place it is meant for."
+    },
+    {
+      "word": "imagery",
+      "definition": "Descriptive language that helps you picture or sense something in your mind."
+    },
+    {
+      "word": "discovery",
+      "definition": "Finding or learning about something for the first time."
+    },
+    {
+      "word": "surgery",
+      "definition": "Medical treatment in which a doctor carries out an operation."
+    },
+    {
+      "word": "nursery",
+      "definition": "A place where young plants are grown and cared for."
+    },
+    {
+      "word": "treachery",
+      "definition": "Betrayal by someone who was trusted."
+    },
+    {
+      "word": "stationery",
+      "definition": "Things used for writing, such as paper, pens and envelopes."
+    },
+    {
+      "word": "confectionery",
+      "definition": "Sweets, chocolates and other sugary treats."
+    },
+    {
+      "word": "skulduggery",
+      "definition": "Dishonest tricks used to get what someone wants."
+    }
+  ]
+}

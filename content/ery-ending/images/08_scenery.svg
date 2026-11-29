@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">scenery</title>
+  <desc id="desc">Mountain peaks and a winding river seen through a train window</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><rect x="10" y="14" width="132" height="84" rx="9" fill="#aa754e"/><rect x="16" y="20" width="120" height="72" rx="4" fill="#95d4de"/><circle cx="112" cy="36" r="8" fill="#f0b54a" stroke="none" stroke-width="3"/><path d="M17 77l30-47 25 33 22-29 41 44v13H17Z" fill="#557da2" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M35 49l12-19 12 16-9-3-6 6-2-7Z" fill="#fff8df" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M17 78q38-24 65-9t53-9v31H17Z" fill="#579464" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M90 64q-36 13-18 16q13 4-10 11H35q45-10 28-13q-9-4 27-14Z" fill="#95d4de" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">scenery</text>
+</svg>

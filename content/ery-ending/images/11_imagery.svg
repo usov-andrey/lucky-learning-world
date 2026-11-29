@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">imagery</title>
+  <desc id="desc">An open book with a rain cloud in a thought bubble above it</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M30 71Q53 65 75 75Q95 64 120 69L120 102Q96 97 75 108Q55 99 30 104Z" fill="#fff8df" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M75 76V106M38 80Q54 76 67 83M84 83Q96 77 113 78" fill="none" stroke="#aa754e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="84" cy="59" r="4" fill="#fff8df" stroke="#557da2" stroke-width="3"/><circle cx="93" cy="51" r="5" fill="#fff8df" stroke="#557da2" stroke-width="3"/><path d="M86 43q-13-2-10-12q1-10 12-10q6-17 22-10q10-4 16 5q14 2 11 16q-1 11-14 11Z" fill="#95d4de" stroke="#557da2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M95 29q0-7 7-7q6-10 15 0q8 1 7 7Z" fill="#557da2" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M98 33l-2 4m10-4-2 4m10-4-2 4" fill="none" stroke="#327f79" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">imagery</text>
+</svg>

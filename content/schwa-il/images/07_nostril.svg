@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">nostril</title>
+  <desc id="desc">A nose with one nostril circled</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M62 18Q64 42 48 60Q37 76 48 82Q55 87 65 80Q72 91 81 84Q88 77 94 82Q112 90 117 77Q119 68 105 58Q92 48 92 26" fill="#cf926b" stroke="#704e3c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="58" cy="76" rx="6" ry="3.7" fill="#704e3c"/><ellipse cx="101" cy="76" rx="6" ry="3.7" fill="#704e3c"/><circle cx="58" cy="76" r="12" fill="none" stroke="#327f79" stroke-width="3"/><path d="M46 84L28 97" fill="none" stroke="#327f79" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">nostril</text>
+</svg>

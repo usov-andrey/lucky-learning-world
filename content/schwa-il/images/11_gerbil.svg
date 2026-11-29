@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">gerbil</title>
+  <desc id="desc">A sandy brown rodent holding a seed with its long tail curled behind it</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M57 77Q23 100 14 76Q8 57 23 55" fill="none" stroke="#aa754e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="73" cy="71" rx="28" ry="21" fill="#aa754e"/><circle cx="97" cy="54" r="18" fill="#cf926b" stroke="none" stroke-width="3"/><circle cx="90" cy="38" r="9" fill="#aa754e" stroke="none" stroke-width="3"/><circle cx="91" cy="38" r="5" fill="#efae94" stroke="none" stroke-width="3"/><circle cx="104" cy="51" r="2.5" fill="#283e50" stroke="none" stroke-width="3"/><circle cx="115" cy="57" r="2.5" fill="#704e3c" stroke="none" stroke-width="3"/><ellipse cx="110" cy="73" rx="4" ry="7" fill="#f0b54a"/><path d="M94 65l12 7M86 72l17 3" fill="none" stroke="#aa754e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="68" cy="89" rx="11" ry="4" fill="#704e3c"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">gerbil</text>
+</svg>

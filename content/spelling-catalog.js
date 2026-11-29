@@ -1500,7 +1500,68 @@ export const SCHWA_EL_LESSON = {
   })
 };
 
-export const SPELLING_LESSONS = [PAGE_22_LESSON, SCHWA_ER_LESSON, OR_SAYING_ER_LESSON, EAR_SAYING_ER_LESSON, U_SAYING_OO_LESSON, OUGH_GH_AUGH_LESSON, IVE_SAYING_IV_LESSON, IC_ENDING_LESSON, ST_SAYING_S_LESSON, SILENT_LETTERS_LESSON, ICALLY_ENDING_LESSON, SCHWA_AL_LESSON, SCHWA_EL_LESSON];
+function illustratedSpellingLesson(id, pageLabel, topic, entries) {
+  const words = entries.map(([word, definition, extendedExplanation, exampleSentence, hint, imageAlt], index) => {
+    const stem = `${String(index + 1).padStart(2, "0")}_${word.toLowerCase()}`;
+    return {
+      word, definition, extendedExplanation, exampleSentence, hint, imageAlt,
+      image: `content/${id}/images/${stem}.svg`,
+      audio: `content/${id}/audio/${stem}.mp3`,
+      definitionAudio: `content/${id}/audio/definitions/${stem}.mp3`
+    };
+  });
+  return { id, title: "Spelling Test", pageLabel, topic, wordCount: words.length, words };
+}
+
+export const SCHWA_IL_LESSON = illustratedSpellingLesson(
+  "schwa-il", "Schwa ‹il›", "Schwa ‹il›",
+  [
+    ["civil", "Polite and respectful towards other people.", "You can disagree with someone and still speak kindly and listen to their ideas.", "We kept our voices civil even when we disagreed about the rules.", "Polite in a disagreement", "Two people exchanging a friendly greeting"],
+    ["pupil", "A child who learns at school.", "A teacher might show a pupil how to solve a sum, then let them try one on their own.", "Each pupil planted a bean and kept a record of its growth.", "Someone who learns at school", "A learner reading an open book at a desk"],
+    ["pencil", "A writing or drawing tool with a thin core that leaves a mark.", "Most pencils have a graphite core inside a wooden case. A sharpener exposes a fresh point.", "I used a pencil to sketch the shape of the leaf.", "A tool you can sharpen to draw", "A yellow pencil drawing a curved line"],
+    ["weevil", "A small beetle, often with a long snout.", "Some weevils use their snouts to make tiny holes in seeds where they lay their eggs.", "We spotted a weevil on a grain of rice through the magnifying glass.", "A beetle with a snout", "A spotted beetle with six legs and a long curved snout"],
+    ["evil", "Very cruel or wicked.", "In stories, an evil character deliberately tries to hurt others or take away their freedom.", "The evil queen locked the village gates to keep everyone inside.", "Wicked or deliberately cruel", "A shadowy crowned figure guarding a locked gate"],
+    ["peril", "Serious danger.", "Someone is in peril when something could badly hurt them, such as a rising river or a falling rock.", "The lifeguard saw that the swimmer was in peril.", "Serious danger", "A danger sign beside falling rocks"],
+    ["nostril", "One of the two openings at the end of your nose.", "When you breathe in through your nose, air enters through your nostrils.", "One nostril tickled when I sniffed the pepper.", "An opening in your nose", "A nose with one nostril circled"],
+    ["basil", "A herb with fragrant leaves used in cooking.", "Fresh basil grows in pairs of leaves on a stem. You might smell it in pesto or on a pizza.", "I tore a basil leaf and sprinkled it over the tomatoes.", "A fragrant green herb", "A sprig of basil with pairs of bright green leaves"],
+    ["April", "The fourth month of the year.", "April comes after March and has thirty days. Like every month name, it starts with a capital letter.", "Our class planted sunflower seeds in April.", "The month after March", "A calendar showing month four and thirty dates"],
+    ["fossil", "The remains or trace of an ancient living thing preserved in rock.", "A fossil might be a shell, a bone or even a footprint left in soft mud that later hardened.", "The fossil showed the spiral shape of an ancient shell.", "A trace of ancient life in rock", "A spiral shell imprint in a slab of rock"],
+    ["gerbil", "A small rodent with a long, furry tail.", "A gerbil uses its strong back legs to hop and its front paws to dig burrows.", "The gerbil held a seed between its paws.", "A small burrowing rodent", "A sandy brown rodent holding a seed with its long tail curled behind it"],
+    ["anvil", "A heavy metal block used for shaping metal with a hammer.", "A blacksmith rests a piece of metal on the flat top of an anvil while working on it.", "The blacksmith set the horseshoe on the anvil.", "A blacksmith's heavy metal block", "A metal anvil with a pointed horn and a broad base"],
+    ["utensil", "A tool used for a practical job, especially in a kitchen.", "A whisk, a ladle and a wooden spoon are utensils that help you prepare or serve food.", "I chose a wooden spoon as my utensil for stirring the soup.", "A tool for preparing or serving food", "A wooden spoon beside a wire whisk"],
+    ["tendril", "A thin, curling part of a plant that can grip a support.", "A pea plant sends out tendrils that curl around sticks or string as it climbs.", "A green tendril curled around the garden cane.", "A plant's curling grip", "A pea shoot with a tendril curling around a cane"],
+    ["lentil", "A small, flat edible seed from a plant in the pea family.", "Lentils can be green, brown or red. When cooked, they soften and can thicken a soup.", "I picked up a red lentil before we added the rest to the pot.", "A flat seed often cooked in soup", "A scoop filled with small flat orange lentils"],
+    ["council", "A group of people chosen to discuss issues and make decisions.", "A school council might collect ideas from pupils and decide which ones to suggest to the head teacher.", "Our school council voted to put a bench in the playground.", "A group that makes decisions together", "A group seated around one meeting table"],
+    ["stencil", "A sheet with a shape cut out so you can copy the shape onto another surface.", "Hold the sheet still and dab paint through the opening. Lift it to see the outline you have copied.", "I used a stencil to paint matching stars on the poster.", "A cut-out guide for copying shapes", "A sheet with a star-shaped hole beside a matching painted star"],
+    ["tranquil", "Calm, quiet and peaceful.", "A place might feel tranquil when the water is still and only a few gentle sounds can be heard.", "The pond was tranquil before the ducks woke up.", "Calm and peaceful", "A still lake beneath hills and a pale sun"]
+  ]
+);
+
+export const ERY_ENDING_LESSON = illustratedSpellingLesson(
+  "ery-ending", "‹-ery›", "Words ending in ‹-ery›",
+  [
+    ["gallery", "A place where people can look at works of art.", "A gallery can show paintings, photographs or sculptures. Visitors often move between the pieces to look closely.", "We stopped at a painting of the sea in the gallery.", "A place to look at art", "Two framed paintings hanging on a gallery wall"],
+    ["pottery", "Objects made by shaping clay and firing it until it becomes hard.", "Bowls, mugs and vases can all be pottery. A potter can shape the clay by hand or on a spinning wheel.", "We saw colourful pottery drying on the studio shelf.", "Bowls and other objects made from clay", "A clay vase and a glazed bowl on a shelf"],
+    ["archery", "The sport of shooting arrows from a bow at a target.", "In a competition, archers earn points for where their arrows land on a marked target.", "At the archery club we counted the coloured rings on the target.", "A sport with a bow and a target", "A round archery target with coloured scoring rings"],
+    ["lottery", "A draw in which chance decides which ticket wins a prize.", "Each ticket has a number or mark. A winning entry is picked at random from the entries.", "The school held a free lottery to decide who would name the new library mascot.", "A draw decided by chance", "Numbered tickets beside a jar holding folded entries"],
+    ["bravery", "The courage to do something difficult or frightening.", "Showing bravery can be as quiet as speaking up for someone even when your voice shakes.", "It took bravery to stand up and read my poem to the whole school.", "Courage when something feels scary", "A pupil standing at a microphone before an audience"],
+    ["slavery", "A system in which people are treated as property and forced to work without freedom.", "Enslaved people fought for the right to live freely and make their own choices. People also worked together to end slavery.", "In history we learned about people who fought to end slavery.", "A system that takes away people's freedom", "Two sides of a broken chain separated by a gap"],
+    ["butchery", "The work of cutting and preparing meat for sale.", "A butcher divides meat into cuts that people can buy to cook at home.", "The apprentice learned butchery at the village shop.", "The work done by a butcher", "A butcher's striped shop counter with prepared cuts of meat"],
+    ["scenery", "The natural things you can see around you in a place.", "Hills, woods, waterfalls and wide rivers can all be part of the scenery on a journey.", "We watched the mountain scenery from the train window.", "The landscape around you", "Mountain peaks and a winding river seen through a train window"],
+    ["bakery", "A place where bread, cakes or pastries are made or sold.", "A baker mixes dough, shapes it and puts it in the oven. You might visit a bakery to buy a fresh loaf.", "The bakery smelled of warm bread when we opened the door.", "A place to buy freshly baked bread", "A shop window displaying golden loaves"],
+    ["delivery", "The act of taking something to the person or place it is meant for.", "A parcel makes its last part of the journey when a driver or rider brings it to the right address.", "The delivery of our class books arrived just before lunch.", "Bringing something to its destination", "A van bringing a parcel to a front door"],
+    ["imagery", "Descriptive language that helps you picture or sense something in your mind.", "A writer can use details about sounds, smells or colours to help a reader imagine a scene.", "The poem's imagery helped me hear the rain drumming on the roof.", "Words that make a picture in your mind", "An open book with a rain cloud in a thought bubble above it"],
+    ["discovery", "Finding or learning about something for the first time.", "A discovery can happen when someone notices a detail they have never seen before and asks what it means.", "Our discovery of tiny eggs under a leaf surprised the whole class.", "Finding something new", "A magnifying glass revealing a cluster of eggs on a leaf"],
+    ["surgery", "Medical treatment in which a doctor carries out an operation.", "Surgeons work with a team to treat an injury or illness. Some operations repair a part of the body.", "The vet said our dog needed surgery to fix its broken leg.", "Medical treatment through an operation", "An operating lamp shining on a hospital operating table"],
+    ["nursery", "A place where young plants are grown and cared for.", "A plant nursery gives seedlings the light, water and shelter they need before they are planted elsewhere. A nursery can also be a place that cares for young children.", "We bought two young mango trees from the plant nursery.", "A place for growing young plants", "Rows of seedlings in pots inside a greenhouse"],
+    ["treachery", "Betrayal by someone who was trusted.", "If a character promises to help a friend but secretly helps the friend's enemy, the story may describe that act as treachery.", "In the story, the knight's treachery put the secret map in the enemy's hands.", "Betraying someone's trust", "A knight secretly passing a rolled map behind a shield"],
+    ["stationery", "Things used for writing, such as paper, pens and envelopes.", "A stationery cupboard might hold the supplies you need to write a letter and post it. Think of the e in envelope to remember the spelling.", "I chose a blue envelope from the stationery drawer.", "Paper, pens and envelopes", "A pen lying beside lined paper and an envelope"],
+    ["confectionery", "Sweets, chocolates and other sugary treats.", "A shop may arrange different kinds of confectionery in jars or boxes for people to choose from.", "The shop window was full of colourful confectionery.", "Sweets and chocolates", "Wrapped sweets and chocolates in a glass jar"],
+    ["skulduggery", "Dishonest tricks used to get what someone wants.", "A story might involve skulduggery when someone swaps a clue or hides a card to win unfairly.", "The detective suspected skulduggery when the winning ticket vanished.", "Sneaky or dishonest tricks", "A hand hiding an extra playing card behind a fan of cards"]
+  ]
+);
+
+export const SPELLING_LESSONS = [PAGE_22_LESSON, SCHWA_ER_LESSON, OR_SAYING_ER_LESSON, EAR_SAYING_ER_LESSON, U_SAYING_OO_LESSON, OUGH_GH_AUGH_LESSON, IVE_SAYING_IV_LESSON, IC_ENDING_LESSON, ST_SAYING_S_LESSON, SILENT_LETTERS_LESSON, ICALLY_ENDING_LESSON, SCHWA_AL_LESSON, SCHWA_EL_LESSON, SCHWA_IL_LESSON, ERY_ENDING_LESSON];
 export const DEFAULT_SPELLING_LESSON_ID = SPELLING_LESSONS.at(-1)?.id || PAGE_22_LESSON.id;
 
 export function getSpellingLesson(id) {

@@ -798,3 +798,10 @@ thoroughly.
 - **[AC-131]** Each word has an English definition, explanation, example, hint and original illustration, plus British Sonia word and definition recordings at -15%.
 - **[AC-132]** The picker offers all thirteen lessons, restores a saved choice and uses the new deck in Learn, Tiles, Digital Test and Paper Test.
 - **[AC-133]** The unit suite, coverage gate and Chromium scenario pass. GitHub Pages serves v1.16.0 and all 54 lesson assets match the release.
+
+## 41. Add Schwa ‹il› and ‹-ery› Spelling Lessons (TASK-038)
+
+- **[AC-134]** Append Schwa ‹il› then ‹-ery› with all 18 words per photograph in printed order, including capitalised April.
+- **[AC-135]** Provide an English definition, explanation, example, hint, illustration and British Sonia recordings of the word and definition at -15% for each card.
+- **[AC-136]** Offer fifteen lessons, default to ‹-ery› for a fresh profile, restore valid saved choices and support Learn, Tiles, Digital Test and Paper Test.
+- **[AC-137]** Pass the unit suite, coverage gate and Chromium scenario. Publish v1.17.0 and verify both manifests and all 108 media files on GitHub Pages.

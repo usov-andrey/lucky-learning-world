@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">treachery</title>
+  <desc id="desc">A knight secretly passing a rolled map behind a shield</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M29 47l27-9 25 9v29Q75 88 55 98Q35 88 29 73Z" fill="#557da2" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M56 48v37m-13-23h26" fill="none" stroke="#fff8df" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M40 39V29q0-15 16-15q17 0 18 15v9Z" fill="#879491" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M44 30h26" fill="none" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M73 54l17 6 10-5m42 7-18-2-11-5" fill="none" stroke="#cf926b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M96 43l22 6-6 24-22-6Z" fill="#fff8df" stroke="#aa754e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M98 54l10 3" fill="none" stroke="#bf7859" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">treachery</text>
+</svg>

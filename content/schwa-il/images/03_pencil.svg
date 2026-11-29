@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">pencil</title>
+  <desc id="desc">A yellow pencil drawing a curved line</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M17 91Q21 64 44 85T71 78" fill="none" stroke="#879491" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 80L72 60L121 11L133 23L84 72Z" fill="#f0b54a" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 80L72 60L84 72Z" fill="#cf926b" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 80l3-9 6 5Z" fill="#283e50" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M120 12l6-6q3-3 6 0l7 7q2 3 0 6l-6 6Z" fill="#ca6356" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 62l46-46" fill="none" stroke="#fff8df" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">pencil</text>
+</svg>

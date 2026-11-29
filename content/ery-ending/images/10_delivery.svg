@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">delivery</title>
+  <desc id="desc">A van bringing a parcel to a front door</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><rect x="10" y="47" width="62" height="35" rx="4" fill="#327f79"/><path d="M71 56H86l15 14v12H71Z" fill="#579464" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 60h9l8 10H76Z" fill="#95d4de" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="84" r="8" fill="#283e50" stroke="none" stroke-width="3"/><circle cx="81" cy="84" r="8" fill="#283e50" stroke="none" stroke-width="3"/><rect x="111" y="22" width="31" height="63" rx="4" fill="#aa754e"/><rect x="115" y="29" width="23" height="51" rx="4" fill="#bf7859"/><circle cx="132" cy="55" r="2" fill="#f0b54a" stroke="none" stroke-width="3"/><rect x="101" y="79" width="26" height="17" rx="4" fill="#f0b54a"/><rect x="111" y="79" width="5" height="8" rx="4" fill="#aa754e"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">delivery</text>
+</svg>

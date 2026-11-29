@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">butchery</title>
+  <desc id="desc">A butcher's striped shop counter with prepared cuts of meat</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><rect x="17" y="27" width="120" height="65" rx="4" fill="#fff8df"/><rect x="14" y="23" width="126" height="14" rx="4" fill="#ca6356"/><rect x="16" y="23" width="8" height="14" rx="1" fill="#fff8df"/><rect x="34" y="23" width="8" height="14" rx="1" fill="#fff8df"/><rect x="52" y="23" width="8" height="14" rx="1" fill="#fff8df"/><rect x="70" y="23" width="8" height="14" rx="1" fill="#fff8df"/><rect x="88" y="23" width="8" height="14" rx="1" fill="#fff8df"/><rect x="106" y="23" width="8" height="14" rx="1" fill="#fff8df"/><rect x="124" y="23" width="8" height="14" rx="1" fill="#fff8df"/><rect x="20" y="61" width="114" height="28" rx="4" fill="#95d4de"/><path d="M28 77q3-14 15-12l10 10q-7 9-25 2ZM66 76q2-15 18-10q12 5 12 13Z" fill="#ca6356" stroke="#704e3c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="15" y="86" width="124" height="10" rx="4" fill="#aa754e"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">butchery</text>
+</svg>

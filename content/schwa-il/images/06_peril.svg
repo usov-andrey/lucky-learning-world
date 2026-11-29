@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">peril</title>
+  <desc id="desc">A danger sign beside falling rocks</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M96 9L138 10L143 83L132 78L130 56L117 51L115 35L101 30Z" fill="#879491" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M94 47l8 3 3 8-12 1-4-6Z M110 75l11 1 5 10-15 2-6-8Z" fill="#aa754e" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="49" y="76" width="6" height="25" rx="4" fill="#704e3c"/><path d="M52 24L82 78H22Z" fill="#f0b54a" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="49" y="43" width="6" height="18" rx="4" fill="#283e50"/><circle cx="52" cy="69" r="3" fill="#283e50" stroke="none" stroke-width="3"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">peril</text>
+</svg>

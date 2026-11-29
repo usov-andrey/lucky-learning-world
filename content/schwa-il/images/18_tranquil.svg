@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">tranquil</title>
+  <desc id="desc">A still lake beneath hills and a pale sun</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><circle cx="109" cy="32" r="12" fill="#f0b54a" stroke="none" stroke-width="3"/><path d="M9 65Q37 25 64 52Q86 30 109 48L144 60V78H9Z" fill="#579464" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M9 66Q77 59 144 66V95H9Z" fill="#95d4de" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M21 75h42m5 9h38m-9-13h34" fill="none" stroke="#fff8df" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">tranquil</text>
+</svg>

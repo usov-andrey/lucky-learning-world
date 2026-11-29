@@ -1,0 +1,80 @@
+{
+  "lessonId": "schwa-il",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-15%",
+  "approval": "Reuses the Sonia British female voice approved for TASK-008 on 2026-08-04, as required by DEVELOPMENT_RULES.md section 11.",
+  "words": [
+    {
+      "word": "civil",
+      "definition": "Polite and respectful towards other people."
+    },
+    {
+      "word": "pupil",
+      "definition": "A child who learns at school."
+    },
+    {
+      "word": "pencil",
+      "definition": "A writing or drawing tool with a thin core that leaves a mark."
+    },
+    {
+      "word": "weevil",
+      "definition": "A small beetle, often with a long snout."
+    },
+    {
+      "word": "evil",
+      "definition": "Very cruel or wicked."
+    },
+    {
+      "word": "peril",
+      "definition": "Serious danger."
+    },
+    {
+      "word": "nostril",
+      "definition": "One of the two openings at the end of your nose."
+    },
+    {
+      "word": "basil",
+      "definition": "A herb with fragrant leaves used in cooking."
+    },
+    {
+      "word": "April",
+      "definition": "The fourth month of the year."
+    },
+    {
+      "word": "fossil",
+      "definition": "The remains or trace of an ancient living thing preserved in rock."
+    },
+    {
+      "word": "gerbil",
+      "definition": "A small rodent with a long, furry tail."
+    },
+    {
+      "word": "anvil",
+      "definition": "A heavy metal block used for shaping metal with a hammer."
+    },
+    {
+      "word": "utensil",
+      "definition": "A tool used for a practical job, especially in a kitchen."
+    },
+    {
+      "word": "tendril",
+      "definition": "A thin, curling part of a plant that can grip a support."
+    },
+    {
+      "word": "lentil",
+      "definition": "A small, flat edible seed from a plant in the pea family."
+    },
+    {
+      "word": "council",
+      "definition": "A group of people chosen to discuss issues and make decisions."
+    },
+    {
+      "word": "stencil",
+      "definition": "A sheet with a shape cut out so you can copy the shape onto another surface."
+    },
+    {
+      "word": "tranquil",
+      "definition": "Calm, quiet and peaceful."
+    }
+  ]
+}

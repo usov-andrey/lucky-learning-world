@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">basil</title>
+  <desc id="desc">A sprig of basil with pairs of bright green leaves</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M74 102Q69 65 84 19" fill="none" stroke="#327f79" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 76Q44 73 43 48Q68 43 76 76ZM76 59Q100 64 109 37Q84 33 76 59ZM80 43Q59 44 58 24Q78 24 80 43ZM82 31Q81 11 99 8Q102 26 82 31Z" fill="#579464" stroke="#327f79" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">basil</text>
+</svg>

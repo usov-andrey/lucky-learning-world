@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">lottery</title>
+  <desc id="desc">Numbered tickets beside a jar holding folded entries</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><rect x="62" y="31" width="65" height="67" rx="13" fill="#95d4de"/><rect x="66" y="22" width="57" height="10" rx="4" fill="#327f79"/><path d="M70 66l17-5 6 15-17 5ZM89 81l16-10 9 14-17 7ZM96 51l17 2-3 12-16-2Z" fill="#fff8df" stroke="#557da2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M11 41L53 29L62 55L20 66Z" fill="#f0b54a" stroke="#aa754e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><text x="36" y="53" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#283e50">08</text></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">lottery</text>
+</svg>

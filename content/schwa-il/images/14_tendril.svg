@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">tendril</title>
+  <desc id="desc">A pea shoot with a tendril curling around a cane</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M97 14l-4 87" fill="none" stroke="#aa754e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M51 99Q49 68 71 52Q91 37 101 48Q109 59 98 63Q86 65 88 52" fill="none" stroke="#327f79" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M58 74Q32 74 31 50Q52 47 58 74ZM64 60Q66 35 82 32Q88 47 64 60Z" fill="#579464" stroke="#327f79" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">tendril</text>
+</svg>

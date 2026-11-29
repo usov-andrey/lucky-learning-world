@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">weevil</title>
+  <desc id="desc">A spotted beetle with six legs and a long curved snout</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M58 51L42 36L28 39M56 63L35 62L25 69M63 74L48 90L34 90M88 49L92 30L107 25M92 64L108 57L122 62M84 76L98 87L111 86" fill="none" stroke="#283e50" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="74" cy="62" rx="24" ry="28" fill="#aa754e"/><path d="M70 36Q62 60 75 89" fill="none" stroke="#704e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="62" cy="54" r="3" fill="#f0b54a" stroke="none" stroke-width="3"/><circle cx="81" cy="51" r="3" fill="#f0b54a" stroke="none" stroke-width="3"/><circle cx="84" cy="66" r="3" fill="#f0b54a" stroke="none" stroke-width="3"/><circle cx="66" cy="70" r="3" fill="#f0b54a" stroke="none" stroke-width="3"/><circle cx="93" cy="40" r="12" fill="#704e3c" stroke="none" stroke-width="3"/><circle cx="97" cy="37" r="2.5" fill="#fff8df" stroke="none" stroke-width="3"/><path d="M99 45Q117 44 115 58" fill="none" stroke="#704e3c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">weevil</text>
+</svg>

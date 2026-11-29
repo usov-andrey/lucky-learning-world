@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">bravery</title>
+  <desc id="desc">A pupil standing at a microphone before an audience</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><g transform="translate(68 43) scale(1.05)"><path d="M-19 32 Q-18 8 0 9 Q18 9 19 32Z" fill="#327f79" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-1" r="12" fill="#cf926b" stroke="none" stroke-width="3"/><path d="M-12 -1Q-13 -19 3 -14Q11 -12 13 -5Q4 -3 0 -8Q-6 -2 -12 -1Z" fill="#704e3c" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g><path d="M96 93V53l-9-9" fill="none" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="85" cy="42" rx="6" ry="4" fill="#283e50"/><rect x="22" y="87" width="104" height="6" rx="4" fill="#aa754e"/><circle cx="30" cy="104" r="9" fill="#557da2" stroke="none" stroke-width="3"/><circle cx="52" cy="104" r="9" fill="#557da2" stroke="none" stroke-width="3"/><circle cx="103" cy="104" r="9" fill="#557da2" stroke="none" stroke-width="3"/><circle cx="125" cy="104" r="9" fill="#557da2" stroke="none" stroke-width="3"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">bravery</text>
+</svg>

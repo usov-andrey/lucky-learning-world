@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">stationery</title>
+  <desc id="desc">A pen lying beside lined paper and an envelope</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><rect x="26" y="18" width="66" height="75" rx="4" fill="#fff8df"/><path d="M36 33h44" fill="none" stroke="#95d4de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 42h44" fill="none" stroke="#95d4de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 51h44" fill="none" stroke="#95d4de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 60h44" fill="none" stroke="#95d4de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 69h44" fill="none" stroke="#95d4de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="74" y="56" width="60" height="38" rx="4" fill="#f0b54a"/><path d="M74 56l30 20 30-20" fill="none" stroke="#aa754e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 89l4-13 47-47 8 8-48 47Z" fill="#557da2" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 89l4-13 7 8Z" fill="#aa754e" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">stationery</text>
+</svg>

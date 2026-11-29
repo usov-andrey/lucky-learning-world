@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">lentil</title>
+  <desc id="desc">A scoop filled with small flat orange lentils</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M26 73Q24 33 64 33Q94 33 100 56L136 39L141 48L97 74Q62 103 26 73Z" fill="#aa754e" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="63" cy="57" rx="31" ry="20" fill="#704e3c"/><ellipse cx="44" cy="53" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="55" cy="44" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="69" cy="46" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="81" cy="52" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="77" cy="65" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="60" cy="62" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="45" cy="65" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="58" cy="53" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="68" cy="56" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="107" cy="87" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="117" cy="79" rx="5" ry="3.5" fill="#ed994a"/><ellipse cx="125" cy="89" rx="5" ry="3.5" fill="#ed994a"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">lentil</text>
+</svg>

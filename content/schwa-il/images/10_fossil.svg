@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">fossil</title>
+  <desc id="desc">A spiral shell imprint in a slab of rock</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M24 29L68 15L115 20L136 43L124 85L88 101L42 93L18 65Z" fill="#d3b69a" stroke="#aa754e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 59q3-8 9-3q6 6-2 12q-11 8-20-3q-10-15 7-26q21-12 35 8q16 26-13 40q-21 8-38-7" fill="none" stroke="#aa754e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 75l-6 7M66 82l-4 7M78 86v7M89 84l5 7M101 76l8 4M105 65l8 1M104 53l8-4M96 42l5-7M83 39l1-7M74 39l-4-6" fill="none" stroke="#aa754e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">fossil</text>
+</svg>

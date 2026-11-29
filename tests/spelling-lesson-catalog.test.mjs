@@ -10,6 +10,9 @@
 // @task TASK-033
 // @task TASK-034
 // @task TASK-035
+// @task TASK-038
+// @ac AC-134 Lesson order and capitalised April
+// @ac AC-135 Local media for both lessons
 // @task TASK-037
 // @ac AC-130 Schwa el order and default
 // @ac AC-131 Illustrated words and Sonia audio
@@ -63,6 +66,8 @@ import {
   ICALLY_ENDING_LESSON,
   SCHWA_AL_LESSON,
   SCHWA_EL_LESSON,
+  SCHWA_IL_LESSON,
+  ERY_ENDING_LESSON,
   SPELLING_LESSONS,
   DEFAULT_SPELLING_LESSON_ID,
   getSpellingLesson,
@@ -70,8 +75,8 @@ import {
   setSelectedSpellingLessonId
 } from "../content/spelling-catalog.js";
 
-test("TASK-037 AC-130: catalog exposes thirteen lessons and defaults to Schwa el", () => {
-  assert.equal(SPELLING_LESSONS.length, 13);
+test("TASK-038 AC-134: catalog appends the two lessons in photo order", () => {
+  assert.equal(SPELLING_LESSONS.length, 15);
   assert.equal(PAGE_22_LESSON.id, "page-22");
   assert.equal(PAGE_22_LESSON.words.length, 18);
   assert.equal(SCHWA_ER_LESSON.id, "schwa-er");
@@ -93,7 +98,8 @@ test("TASK-037 AC-130: catalog exposes thirteen lessons and defaults to Schwa el
   assert.equal(SILENT_LETTERS_LESSON.id, "silent-letters");
   assert.equal(SILENT_LETTERS_LESSON.words.length, 18);
   assert.equal(ICALLY_ENDING_LESSON.id, "ically-ending");
-  assert.equal(DEFAULT_SPELLING_LESSON_ID, "schwa-el");
+  assert.deepEqual(SPELLING_LESSONS.slice(-3), [SCHWA_EL_LESSON, SCHWA_IL_LESSON, ERY_ENDING_LESSON]);
+  assert.equal(DEFAULT_SPELLING_LESSON_ID, "ery-ending");
 });
 
 test("TASK-005 AC-10 & AC-15, updated by TASK-032 AC-112: getSpellingLesson returns requested lesson or safely falls back to the newest lesson", () => {
@@ -110,8 +116,8 @@ test("TASK-005 AC-10 & AC-15, updated by TASK-032 AC-112: getSpellingLesson retu
   assert.equal(getSpellingLesson("ically-ending"), ICALLY_ENDING_LESSON);
   assert.equal(getSpellingLesson("schwa-al"), SCHWA_AL_LESSON);
   assert.equal(getSpellingLesson("schwa-el"), SCHWA_EL_LESSON);
-  assert.equal(getSpellingLesson("unknown-lesson-id"), SCHWA_EL_LESSON);
-  assert.equal(getSpellingLesson(null), SCHWA_EL_LESSON);
+  assert.equal(getSpellingLesson("unknown-lesson-id"), ERY_ENDING_LESSON);
+  assert.equal(getSpellingLesson(null), ERY_ENDING_LESSON);
 });
 
 test("TASK-008 AC-25 & AC-26 and TASK-010 AC-29: catalog exposes complete Sonia-backed lesson content", () => {
@@ -460,13 +466,28 @@ test("TASK-037 AC-130 & AC-131: Schwa el matches the schoolbook and includes mat
   checkIllustratedLesson(SCHWA_EL_LESSON, expected, "TASK-037");
 });
 
+test("TASK-038 AC-134 & AC-135: both photographed lists have complete cards in printed order", () => {
+  assert.equal(SCHWA_IL_LESSON.pageLabel, "Schwa ‹il›");
+  checkIllustratedLesson(SCHWA_IL_LESSON, [
+    "civil", "pupil", "pencil", "weevil", "evil", "peril",
+    "nostril", "basil", "April", "fossil", "gerbil", "anvil",
+    "utensil", "tendril", "lentil", "council", "stencil", "tranquil"
+  ], "TASK-038");
+  assert.equal(ERY_ENDING_LESSON.pageLabel, "‹-ery›");
+  checkIllustratedLesson(ERY_ENDING_LESSON, [
+    "gallery", "pottery", "archery", "lottery", "bravery", "slavery",
+    "butchery", "scenery", "bakery", "delivery", "imagery", "discovery",
+    "surgery", "nursery", "treachery", "stationery", "confectionery", "skulduggery"
+  ], "TASK-038");
+});
+
 function checkIllustratedLesson(lesson, expected, taskId) {
   const directory = "content/" + lesson.id;
   assert.equal(lesson.wordCount, expected.length);
   assert.deepEqual(lesson.words.map(item => item.word), expected);
   const read = asset => fs.readFileSync(new URL(`../${asset}`, import.meta.url));
   for (const [index, item] of lesson.words.entries()) {
-    const stem = String(index + 1).padStart(2, "0") + "_" + item.word;
+    const stem = String(index + 1).padStart(2, "0") + "_" + item.word.toLowerCase();
     for (const field of ["definition", "extendedExplanation", "exampleSentence", "hint", "imageAlt"]) {
       assert.ok(item[field]?.trim(), `${item.word}: missing ${field}`);
       assert.doesNotMatch(item[field], /[\u0400-\u04ff]/, `${item.word}: English content required`);

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">evil</title>
+  <desc id="desc">A shadowy crowned figure guarding a locked gate</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><rect x="62" y="29" width="69" height="70" rx="4" fill="#879491"/><rect x="70" y="31" width="52" height="64" rx="4" fill="#283e50"/><rect x="70" y="32" width="3" height="63" rx="4" fill="#879491"/><rect x="80" y="32" width="3" height="63" rx="4" fill="#879491"/><rect x="90" y="32" width="3" height="63" rx="4" fill="#879491"/><rect x="100" y="32" width="3" height="63" rx="4" fill="#879491"/><rect x="110" y="32" width="3" height="63" rx="4" fill="#879491"/><rect x="120" y="32" width="3" height="63" rx="4" fill="#879491"/><rect x="66" y="59" width="60" height="5" rx="4" fill="#aa754e"/><rect x="91" y="57" width="12" height="13" rx="4" fill="#f0b54a"/><path d="M13 97L22 62Q35 44 48 65L61 97Z" fill="#8973ac" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="35" cy="46" r="12" fill="#283e50" stroke="none" stroke-width="3"/><path d="M20 37L17 21L26 27L33 16L40 27L51 21L48 37Z" fill="#f0b54a" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">evil</text>
+</svg>

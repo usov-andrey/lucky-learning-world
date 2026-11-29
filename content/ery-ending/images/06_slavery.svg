@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">slavery</title>
+  <desc id="desc">Two sides of a broken chain separated by a gap</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><g transform="translate(34 62) scale(0.9)"><path d="M0 0l18-17q9-6 15 1q6 7-2 14L14 13q-9 6-15-1q-4-5 1-12Z" fill="none" stroke="#879491" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(11 75) scale(0.8)"><path d="M0 0l18-16q11-7 15 0q5 7-1 12L14 12q-11 7-14-1Z" fill="none" stroke="#557da2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(96 51) scale(0.9)"><path d="M0 0l16-15q10-9 16-1q6 7-1 13L14 12q-10 8-15-1Z" fill="none" stroke="#879491" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><path d="M82 46l-4-15m6 28 12 6m-21-5-4 13" fill="none" stroke="#f0b54a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">slavery</text>
+</svg>

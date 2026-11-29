@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">anvil</title>
+  <desc id="desc">A metal anvil with a pointed horn and a broad base</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M17 38H56V28H134V48Q102 50 96 64Q91 76 105 83L119 86V94H53V87L65 83Q77 75 70 65L61 55Q32 54 17 38Z" fill="#557da2" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M57 34H131" fill="none" stroke="#95d4de" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">anvil</text>
+</svg>

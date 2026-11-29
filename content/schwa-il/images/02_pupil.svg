@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">pupil</title>
+  <desc id="desc">A learner reading an open book at a desk</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><g transform="translate(77 40) scale(1.25)"><path d="M-19 32 Q-18 8 0 9 Q18 9 19 32Z" fill="#557da2" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-1" r="12" fill="#cf926b" stroke="none" stroke-width="3"/><path d="M-12 -1Q-13 -19 3 -14Q11 -12 13 -5Q4 -3 0 -8Q-6 -2 -12 -1Z" fill="#704e3c" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g><rect x="19" y="92" width="116" height="8" rx="4" fill="#aa754e"/><rect x="26" y="99" width="6" height="12" rx="4" fill="#704e3c"/><rect x="122" y="99" width="6" height="12" rx="4" fill="#704e3c"/><path d="M30 71Q53 65 75 75Q95 64 120 69L120 102Q96 97 75 108Q55 99 30 104Z" fill="#fff8df" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M75 76V106M38 80Q54 76 67 83M84 83Q96 77 113 78" fill="none" stroke="#aa754e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">pupil</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">surgery</title>
+  <desc id="desc">An operating lamp shining on a hospital operating table</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M40 15h38l13 11" fill="none" stroke="#557da2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 37q2-18 17-17q16 1 19 18Z" fill="#327f79" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M83 42L66 65H122l-17-23Z" fill="#fff0bb" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="28" y="69" width="96" height="10" rx="4" fill="#557da2"/><rect x="30" y="61" width="27" height="10" rx="4" fill="#fff8df"/><path d="M41 80v14h-7m77-14v14h8" fill="none" stroke="#879491" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">surgery</text>
+</svg>

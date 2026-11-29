@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">archery</title>
+  <desc id="desc">A round archery target with coloured scoring rings</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(76 4) scale(2.35)"><path d="M65 73l-11 25m35-25 14 25" fill="none" stroke="#aa754e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="78" cy="50" r="35" fill="#fff8df" stroke="#aa754e" stroke-width="3"/><circle cx="78" cy="50" r="27" fill="#283e50" stroke="none" stroke-width="3"/><circle cx="78" cy="50" r="21" fill="#95d4de" stroke="none" stroke-width="3"/><circle cx="78" cy="50" r="14" fill="#ca6356" stroke="none" stroke-width="3"/><circle cx="78" cy="50" r="7" fill="#f0b54a" stroke="none" stroke-width="3"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">archery</text>
+</svg>

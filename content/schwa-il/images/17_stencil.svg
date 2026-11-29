@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">stencil</title>
+  <desc id="desc">A sheet with a star-shaped hole beside a matching painted star</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><path fill="#327f79" fill-rule="evenodd" d="M14 29H85V91H14Z M50 40L55 51L67 51L58 59L61 72L50 65L39 72L42 59L33 51L45 51Z"/><g transform="translate(114 57) scale(1)"><path d="M0 -16L5 -5L17 -5L8 3L11 16L0 9L-11 16L-8 3L-17 -5L-5 -5Z" fill="#f0b54a" stroke="#aa754e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">stencil</text>
+</svg>

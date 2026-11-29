@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">pottery</title>
+  <desc id="desc">A clay vase and a glazed bowl on a shelf</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(76 4) scale(2.35)"><rect x="14" y="87" width="122" height="6" rx="4" fill="#aa754e"/><path d="M40 23H71L66 36Q65 42 76 52Q91 75 69 86H40Q19 74 31 54Q48 38 44 34Z" fill="#bf7859" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 60q22 10 43 0m-44 9q22 9 44 0" fill="none" stroke="#fff8df" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M85 60H135Q131 82 112 86Q91 84 85 60Z" fill="#327f79" stroke="#283e50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="110" cy="60" rx="24" ry="4" fill="#95d4de"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">pottery</text>
+</svg>

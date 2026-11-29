@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">gallery</title>
+  <desc id="desc">Two framed paintings hanging on a gallery wall</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(76 4) scale(2.35)"><rect x="13" y="31" width="61" height="51" rx="1" fill="#aa754e"/><rect x="17" y="35" width="53" height="43" rx="1" fill="#fff8df"/><rect x="20" y="38" width="47" height="37" rx="0" fill="#95d4de"/><circle cx="54" cy="47" r="5" fill="#f0b54a" stroke="none" stroke-width="3"/><path d="M20 75l18-21 10 12 9-10 10 19Z" fill="#327f79" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="82" y="22" width="54" height="62" rx="1" fill="#aa754e"/><rect x="86" y="26" width="46" height="54" rx="1" fill="#fff8df"/><rect x="89" y="29" width="40" height="48" rx="0" fill="#f6ddc5"/><path d="M101 70l-3-17h18l-4 17Z" fill="#bf7859" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M107 55V40" fill="none" stroke="#579464" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="107" cy="39" r="6" fill="#ca6356" stroke="none" stroke-width="3"/></g>
+  <text x="256" y="293" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#283e50">gallery</text>
+</svg>

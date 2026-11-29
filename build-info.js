@@ -1,8 +1,8 @@
 /**
  * Authoritative release metadata. Updated only by scripts/release.mjs.
  */
-export const APP_VERSION = "v1.16.0";
-export const BUILD_TIMESTAMP = "2026-11-20T15:32:29.443Z";
+export const APP_VERSION = "v1.17.0";
+export const BUILD_TIMESTAMP = "2026-11-29T12:32:24.932Z";
 
 // Lucky is in Thailand: show the build time in Bangkok local time (Asia/Bangkok,
 // UTC+7, no DST) rather than UTC, so it matches what she and her parent actually see

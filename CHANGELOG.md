@@ -1,6 +1,21 @@
 # Changelog & Release Notes
 
 
+## 📦 Release v1.17.0 (2026-11-29) — [TASK-038] Add Schwa ‹il› and ‹-ery› Spelling Lessons
+
+### 📋 Acceptance Criteria Satisfied:
+- **AC-134**: Append Schwa ‹il› then ‹-ery› with all 18 words per photograph in printed order, including capitalised April.
+- **AC-135**: Provide an English definition, explanation, example, hint, illustration and British Sonia recordings of the word and definition at -15% for each card.
+- **AC-136**: Offer fifteen lessons, default to ‹-ery› for a fresh profile, restore valid saved choices and support Learn, Tiles, Digital Test and Paper Test.
+
+### 💻 Target Version Files Updated:
+- `package.json`: `v1.17.0`
+- `build-info.js`: `APP_VERSION = "v1.17.0"`, `BUILD_TIMESTAMP = "2026-11-29T12:32:24.932Z"`
+- `sw.js`: `CACHE_NAME = "lucky-world-v1.17.0"`
+- `index.html` cache busters & `manifest.json`
+
+---
+
 ## 📦 Release v1.16.0 (2026-11-20) — [TASK-037] Add Schwa ‹el› Spelling Lesson
 
 ### 📋 Acceptance Criteria Satisfied:
