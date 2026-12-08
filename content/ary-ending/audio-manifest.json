@@ -1,0 +1,80 @@
+{
+  "lessonId": "ary-ending",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-15%",
+  "approval": "Reuses the Sonia British female voice approved for TASK-008 on 2026-08-04, as required by DEVELOPMENT_RULES.md section 11.",
+  "words": [
+    {
+      "word": "literary",
+      "definition": "Related to books, stories, poems or other written works."
+    },
+    {
+      "word": "primary",
+      "definition": "Main or most important."
+    },
+    {
+      "word": "solitary",
+      "definition": "Alone or done alone."
+    },
+    {
+      "word": "diary",
+      "definition": "A book or record in which you write about your experiences and thoughts."
+    },
+    {
+      "word": "library",
+      "definition": "A place or service where people can read or borrow books and other materials."
+    },
+    {
+      "word": "glossary",
+      "definition": "A list that explains special or unfamiliar words used in a book or subject."
+    },
+    {
+      "word": "ordinary",
+      "definition": "Usual or common."
+    },
+    {
+      "word": "necessary",
+      "definition": "Needed in order for something to happen or work."
+    },
+    {
+      "word": "imaginary",
+      "definition": "Existing only in the imagination."
+    },
+    {
+      "word": "dictionary",
+      "definition": "A book or online resource that tells you what words mean."
+    },
+    {
+      "word": "temporary",
+      "definition": "Lasting for only a short or limited time."
+    },
+    {
+      "word": "vocabulary",
+      "definition": "The words a person knows or the words used in a language or subject."
+    },
+    {
+      "word": "itinerary",
+      "definition": "A plan for a trip that shows where you will go and when."
+    },
+    {
+      "word": "secretary",
+      "definition": "A person who helps an organisation or group by arranging meetings and keeping records."
+    },
+    {
+      "word": "hereditary",
+      "definition": "Passed from parents to their children through genes."
+    },
+    {
+      "word": "anniversary",
+      "definition": "A date that marks the passing of one or more years since an event."
+    },
+    {
+      "word": "evolutionary",
+      "definition": "Related to changes in inherited traits across many generations."
+    },
+    {
+      "word": "complementary",
+      "definition": "Working well together because each adds something the other needs."
+    }
+  ]
+}

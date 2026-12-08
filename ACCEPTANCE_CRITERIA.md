@@ -805,3 +805,10 @@ thoroughly.
 - **[AC-135]** Provide an English definition, explanation, example, hint, illustration and British Sonia recordings of the word and definition at -15% for each card.
 - **[AC-136]** Offer fifteen lessons, default to ‹-ery› for a fresh profile, restore valid saved choices and support Learn, Tiles, Digital Test and Paper Test.
 - **[AC-137]** Pass the unit suite, coverage gate and Chromium scenario. Publish v1.17.0 and verify both manifests and all 108 media files on GitHub Pages.
+
+## 42. Add the ‹-ary› Spelling Lesson (TASK-039)
+
+- **[AC-138]** Append ‹-ary› with all 18 words in the photographed order.
+- **[AC-139]** Give each card an English definition, explanation, example, hint, original illustration and British Sonia word and definition recordings at -15%.
+- **[AC-140]** Offer sixteen lessons, open ‹-ary› for new profiles, preserve saved choices and support Learn, Tiles, Digital Test and Paper Test.
+- **[AC-141]** Pass the automated suite, coverage gate and Chromium scenario, then publish v1.18.0 and verify the public manifest and all 54 media files.

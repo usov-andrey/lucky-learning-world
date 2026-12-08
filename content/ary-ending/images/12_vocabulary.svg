@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">vocabulary</title>
+  <desc id="desc">Three speech bubbles containing short words</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(88 9) scale(2.4)"><path d="M15 24h46v26H36l-9 8v-8H15Z" fill="#82b3d5" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M67 34h59v27h-9v9l-12-9H67Z" fill="#dcaa53" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 66h59v27H60l-8 9v-9H33Z" fill="#a585bd" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="38" y="40" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="#32465c">orbit</text><text x="96" y="50" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="#32465c">gravity</text><text x="63" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="#32465c">moon</text></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">vocabulary</text>
+</svg>

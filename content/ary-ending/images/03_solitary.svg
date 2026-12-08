@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">solitary</title>
+  <desc id="desc">One heron standing beside an empty pond</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(88 9) scale(2.4)"><path d="M13 88q54-21 114 0q-55 17-114 0Z" fill="#82b3d5" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 87l-3-14 7 10 7-16m87 14 4-14 2 13 7-9" fill="none" stroke="#8aa97c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M59 70Q48 53 69 53Q83 53 85 63Q75 76 59 70Z" fill="#82b3d5" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M76 60Q93 50 84 43Q77 39 85 32" fill="none" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="89" cy="32" r="5" fill="#82b3d5" stroke="#32465c" stroke-width="1.5"/><path d="M94 32l13 4-13 1M67 71l-4 16m12-17 1 15m-19 2h12m1-2h11" fill="none" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">solitary</text>
+</svg>

@@ -1,6 +1,6 @@
-# TASK-038 implementation plan
+# TASK-039 implementation plan
 
-1. Transcribe each list and write its learning cards.
-2. Illustrate the cards and generate the Sonia tracks.
-3. Check the lesson picker, media and game modes.
-4. Publish both lessons together and verify the public files.
+1. Transcribe the list and prepare the learning cards.
+2. Draw 18 illustrations and generate 36 Sonia recordings.
+3. Test the catalogue, picker and game modes.
+4. Publish and verify the live lesson files.

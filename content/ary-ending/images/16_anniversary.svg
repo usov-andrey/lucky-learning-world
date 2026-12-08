@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">anniversary</title>
+  <desc id="desc">A calendar with a circled date and celebratory bunting</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(88 9) scale(2.4)"><rect x="39" y="24" width="63" height="67" rx="3" fill="#f9efdc" stroke="#32465c" stroke-width="1.5"/><rect x="39" y="24" width="63" height="16" rx="3" fill="#529789" stroke="#32465c" stroke-width="1.5"/><path d="M50 18v12m40-12v12m-46 22h52m-52 12h52m-52 12h52m-41-30v39m15-39v39m15-39v39" fill="none" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="65" r="9" fill="none" stroke="#32465c" stroke-width="1.5"/><path d="M12 15q63 32 119-4" fill="none" stroke="#c68363" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 18l8 15 10-9m13 3 8 13 9-11m15 0 7 10 9-13m11-4 8 9 8-16" fill="#dcaa53" stroke="#c68363" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">anniversary</text>
+</svg>

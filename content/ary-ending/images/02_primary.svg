@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">primary</title>
+  <desc id="desc">One large star highlighted above two smaller stars</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(88 9) scale(2.4)"><g transform="translate(70 43) scale(1.32)"><path d="M0-16 5-5 17-5 8 3 11 15 0 9-11 15-8 3-17-5-5-5Z" fill="#dcaa53" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(41 79) scale(0.68)"><path d="M0-16 5-5 17-5 8 3 11 15 0 9-11 15-8 3-17-5-5-5Z" fill="#dcaa53" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(100 79) scale(0.68)"><path d="M0-16 5-5 17-5 8 3 11 15 0 9-11 15-8 3-17-5-5-5Z" fill="#dcaa53" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M52 52l-9 5m45-5 9 5M70 17v-6" fill="none" stroke="#529789" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">primary</text>
+</svg>

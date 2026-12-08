@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">itinerary</title>
+  <desc id="desc">A dotted route connecting three numbered stops</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(88 9) scale(2.4)"><path d="M20 79L46 58 65 68 91 36 116 51V84L88 72 66 92 43 82 20 99Z" fill="#f9efdc" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 81Q50 57 64 73T94 64T110 43" fill="none" stroke="#529789" stroke-dasharray="4 4" stroke-width="3"/><circle cx="35" cy="81" r="9" fill="#dcaa53" stroke="#32465c" stroke-width="1.5"/><text x="35" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="9" fill="#32465c">1</text><circle cx="71" cy="72" r="9" fill="#dcaa53" stroke="#32465c" stroke-width="1.5"/><text x="71" y="75" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="9" fill="#32465c">2</text><circle cx="109" cy="43" r="9" fill="#dcaa53" stroke="#32465c" stroke-width="1.5"/><text x="109" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="9" fill="#32465c">3</text></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">itinerary</text>
+</svg>

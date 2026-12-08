@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">imaginary</title>
+  <desc id="desc">A small dragon in a teacup inside a thought bubble</desc>
+  <rect width="512" height="320" rx="32" fill="#fbf2df"/>
+  <g transform="translate(88 9) scale(2.4)"><path d="M26 67Q8 48 26 35Q26 16 52 21Q67 7 84 21Q105 14 112 32Q136 40 122 65Q116 83 88 83H46Q30 84 26 67Z" fill="#f9efdc" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="92" r="5" fill="#f9efdc" stroke="#32465c" stroke-width="1.5"/><circle cx="23" cy="100" r="3" fill="#f9efdc" stroke="#32465c" stroke-width="1.5"/><path d="M58 58q-11-16 3-25l8 7 8-7 2 13 13 4-10 10 11 10-31-1Z" fill="#8aa97c" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="73" cy="48" r="1.4" fill="#32465c" stroke="#32465c" stroke-width="1.5"/><path d="M47 64h52q-4 13-14 15H65q-10-2-18-15Zm52 2q16 0 7 8l-11 2" fill="#a585bd" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">imaginary</text>
+</svg>

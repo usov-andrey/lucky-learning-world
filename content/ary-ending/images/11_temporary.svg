@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">temporary</title>
+  <desc id="desc">A small plank bridge across a stream beside a clock</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(88 9) scale(2.4)"><path d="M43 18Q32 34 45 50T48 102H90Q100 71 88 53T88 18Z" fill="#82b3d5" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 62l62-22 17 22-66 23Z" fill="#c68363" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 58l16 21m-7-24 17 21m-7-24 17 21m-8-24 18 21m-8-25 18 22" fill="none" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="109" cy="30" r="17" fill="#f9efdc" stroke="#32465c" stroke-width="1.5"/><path d="M109 20v10l7 4" fill="none" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">temporary</text>
+</svg>

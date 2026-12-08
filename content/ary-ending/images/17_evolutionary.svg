@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">evolutionary</title>
+  <desc id="desc">A timeline showing three stages in the history of whales</desc>
+  <rect width="512" height="320" rx="32" fill="#edf3f8"/>
+  <g transform="translate(88 9) scale(2.4)"><path d="M13 83h112m-83-4 5 4-5 4m37-8 5 4-5 4" fill="none" stroke="#529789" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 60l14-11 13 2 5 9-8 2-3 9h-5v-9H22l-4 9h-5l3-10Z" fill="#8aa97c" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 62q14-18 26-7l7-5 1 8-11 8-13 1-6 4-6-1 5-6Z" fill="#82b3d5" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 59q5-24 20-12q9 7 13 1l8-6-1 13-12 5q-9 13-25 7Z" fill="#529789" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">evolutionary</text>
+</svg>

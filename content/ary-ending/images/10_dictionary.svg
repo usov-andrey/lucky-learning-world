@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">dictionary</title>
+  <desc id="desc">A dictionary open to the letters A and B</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(88 9) scale(2.4)"><path d="M16 35Q41 29 70 41Q98 29 124 35V86Q96 81 70 93Q43 82 16 87Z" fill="#f9efdc" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 42V92" fill="none" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="45" y="56" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="17" fill="#32465c">A</text><text x="95" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="17" fill="#32465c">B</text><path d="M27 64h30m-29 8h30m21-9h33m-33 8h33" fill="none" stroke="#529789" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">dictionary</text>
+</svg>

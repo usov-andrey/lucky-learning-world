@@ -9,6 +9,8 @@
 // @task TASK-033
 // @task TASK-034
 // @task TASK-035
+// @task TASK-039
+// @ac AC-140 New default and saved selections
 // @task TASK-038
 // @ac AC-136 Both new lessons in the picker
 // @task TASK-037
@@ -42,7 +44,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, "..");
 
-test("TASK-038 AC-136: compact picker defaults to the second new lesson and persists dropdown changes", async () => {
+test("TASK-039 AC-140: compact picker defaults to the new lesson and persists dropdown changes", async () => {
   const htmlContent = fs.readFileSync(path.join(rootDir, "index.html"), "utf8");
   const cssContent = fs.readFileSync(path.join(rootDir, "styles.css"), "utf8");
   const dom = new JSDOM(htmlContent, { url: "http://localhost/" });
@@ -61,18 +63,18 @@ test("TASK-038 AC-136: compact picker defaults to the second new lesson and pers
 
   const picker = app.elements.spellingLessonSelect;
   assert.equal(picker.tagName, "SELECT");
-  assert.equal(picker.options.length, 15, "Dropdown must contain every catalog lesson exactly once");
-  assert.equal(new Set(Array.from(picker.options, option => option.value)).size, 15);
+  assert.equal(picker.options.length, 16, "Dropdown must contain every catalog lesson exactly once");
+  assert.equal(new Set(Array.from(picker.options, option => option.value)).size, 16);
   assert.equal(document.querySelectorAll(".lesson-card").length, 0, "The expanding card grid must be removed");
-  assert.equal(picker.value, "ery-ending", "The newest catalog lesson must be selected without saved state");
-  assert.equal(app.selectedLessonId, "ery-ending");
-  assert.equal(app.spellingEngine.deck.id, "ery-ending");
-  assert.equal(app.elements.learnWordDisplay.textContent, "GALLERY");
+  assert.equal(picker.value, "ary-ending", "The newest catalog lesson must be selected without saved state");
+  assert.equal(app.selectedLessonId, "ary-ending");
+  assert.equal(app.spellingEngine.deck.id, "ary-ending");
+  assert.equal(app.elements.learnWordDisplay.textContent, "LITERARY");
   assert.equal(picker.getAttribute("aria-label"), "Choose spelling lesson");
   assert.match(cssContent, /\.lesson-select\s*\{[\s\S]*?min-height:\s*var\(--min-touch-target\)/);
   assert.match(cssContent, /\.lesson-select\s*\{[\s\S]*?touch-action:\s*manipulation/);
 
-  assert.deepEqual(Array.from(picker.options, option => option.value).slice(-2), ["schwa-il", "ery-ending"]);
+  assert.deepEqual(Array.from(picker.options, option => option.value).slice(-2), ["ery-ending", "ary-ending"]);
   picker.value = "schwa-il";
   picker.dispatchEvent(new window.Event("change", { bubbles: true }));
   assert.equal(app.elements.learnWordDisplay.textContent, "CIVIL");

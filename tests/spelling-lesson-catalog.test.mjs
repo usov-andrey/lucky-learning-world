@@ -10,6 +10,9 @@
 // @task TASK-033
 // @task TASK-034
 // @task TASK-035
+// @task TASK-039
+// @ac AC-138 Textbook order and default
+// @ac AC-139 Complete Sonia-backed cards
 // @task TASK-038
 // @ac AC-134 Lesson order and capitalised April
 // @ac AC-135 Local media for both lessons
@@ -68,6 +71,7 @@ import {
   SCHWA_EL_LESSON,
   SCHWA_IL_LESSON,
   ERY_ENDING_LESSON,
+  ARY_ENDING_LESSON,
   SPELLING_LESSONS,
   DEFAULT_SPELLING_LESSON_ID,
   getSpellingLesson,
@@ -75,8 +79,8 @@ import {
   setSelectedSpellingLessonId
 } from "../content/spelling-catalog.js";
 
-test("TASK-038 AC-134: catalog appends the two lessons in photo order", () => {
-  assert.equal(SPELLING_LESSONS.length, 15);
+test("TASK-039 AC-138: catalog appends the new lesson", () => {
+  assert.equal(SPELLING_LESSONS.length, 16);
   assert.equal(PAGE_22_LESSON.id, "page-22");
   assert.equal(PAGE_22_LESSON.words.length, 18);
   assert.equal(SCHWA_ER_LESSON.id, "schwa-er");
@@ -98,8 +102,8 @@ test("TASK-038 AC-134: catalog appends the two lessons in photo order", () => {
   assert.equal(SILENT_LETTERS_LESSON.id, "silent-letters");
   assert.equal(SILENT_LETTERS_LESSON.words.length, 18);
   assert.equal(ICALLY_ENDING_LESSON.id, "ically-ending");
-  assert.deepEqual(SPELLING_LESSONS.slice(-3), [SCHWA_EL_LESSON, SCHWA_IL_LESSON, ERY_ENDING_LESSON]);
-  assert.equal(DEFAULT_SPELLING_LESSON_ID, "ery-ending");
+  assert.deepEqual(SPELLING_LESSONS.slice(-4), [SCHWA_EL_LESSON, SCHWA_IL_LESSON, ERY_ENDING_LESSON, ARY_ENDING_LESSON]);
+  assert.equal(DEFAULT_SPELLING_LESSON_ID, "ary-ending");
 });
 
 test("TASK-005 AC-10 & AC-15, updated by TASK-032 AC-112: getSpellingLesson returns requested lesson or safely falls back to the newest lesson", () => {
@@ -116,8 +120,8 @@ test("TASK-005 AC-10 & AC-15, updated by TASK-032 AC-112: getSpellingLesson retu
   assert.equal(getSpellingLesson("ically-ending"), ICALLY_ENDING_LESSON);
   assert.equal(getSpellingLesson("schwa-al"), SCHWA_AL_LESSON);
   assert.equal(getSpellingLesson("schwa-el"), SCHWA_EL_LESSON);
-  assert.equal(getSpellingLesson("unknown-lesson-id"), ERY_ENDING_LESSON);
-  assert.equal(getSpellingLesson(null), ERY_ENDING_LESSON);
+  assert.equal(getSpellingLesson("unknown-lesson-id"), ARY_ENDING_LESSON);
+  assert.equal(getSpellingLesson(null), ARY_ENDING_LESSON);
 });
 
 test("TASK-008 AC-25 & AC-26 and TASK-010 AC-29: catalog exposes complete Sonia-backed lesson content", () => {
@@ -479,6 +483,15 @@ test("TASK-038 AC-134 & AC-135: both photographed lists have complete cards in p
     "butchery", "scenery", "bakery", "delivery", "imagery", "discovery",
     "surgery", "nursery", "treachery", "stationery", "confectionery", "skulduggery"
   ], "TASK-038");
+});
+
+test("TASK-039 AC-138 & AC-139: -ary follows the printed order and includes complete local media", () => {
+  assert.equal(ARY_ENDING_LESSON.pageLabel, "‹-ary›");
+  checkIllustratedLesson(ARY_ENDING_LESSON, [
+    "literary", "primary", "solitary", "diary", "library", "glossary",
+    "ordinary", "necessary", "imaginary", "dictionary", "temporary", "vocabulary",
+    "itinerary", "secretary", "hereditary", "anniversary", "evolutionary", "complementary"
+  ], "TASK-039");
 });
 
 function checkIllustratedLesson(lesson, expected, taskId) {

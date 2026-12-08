@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-labelledby="title desc">
+  <title id="title">ordinary</title>
+  <desc id="desc">A plain pebble among several similarly shaped stones</desc>
+  <rect width="512" height="320" rx="32" fill="#edf6ed"/>
+  <g transform="translate(88 9) scale(2.4)"><path d="M15 83Q37 70 62 77T125 78" fill="none" stroke="#8aa97c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 57q-6-9 4-16q13-5 20 5q6 10-7 12Z" fill="#b0ac9c" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 71q-6-9 4-16q13-5 20 5q6 10-7 12Z" fill="#b0ac9c" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 56q-6-9 4-16q13-5 20 5q6 10-7 12Z" fill="#b0ac9c" stroke="#32465c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#32465c">ordinary</text>
+</svg>

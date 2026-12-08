@@ -287,16 +287,16 @@ test(
       );
       console.log(`[e2e] Math Mix complete: ${JSON.stringify(mixProgressSeen)}`);
 
-      // @task TASK-038
-      // @ac AC-136: The newest lesson works across Learn, Digital, Paper and Tiles.
+      // @task TASK-039
+      // @ac AC-140: The newest lesson works across Learn, Digital, Paper and Tiles.
       // --- Word Realm: Learn mode, all words forward and back ----------------
       await page.locator("#btn-enter-word").click();
-      assert.equal(await page.locator("#spelling-lesson-select").inputValue(), "ery-ending");
-      assert.equal(await page.locator("#spelling-lesson-select option").count(), 15);
-      assert.equal((await page.locator("#learn-word-display").textContent()).trim(), "GALLERY");
-      await page.locator("#spelling-lesson-select").selectOption("schwa-il");
-      assert.equal((await page.locator("#learn-word-display").textContent()).trim(), "CIVIL");
+      assert.equal(await page.locator("#spelling-lesson-select").inputValue(), "ary-ending");
+      assert.equal(await page.locator("#spelling-lesson-select option").count(), 16);
+      assert.equal((await page.locator("#learn-word-display").textContent()).trim(), "LITERARY");
       await page.locator("#spelling-lesson-select").selectOption("ery-ending");
+      assert.equal((await page.locator("#learn-word-display").textContent()).trim(), "GALLERY");
+      await page.locator("#spelling-lesson-select").selectOption("ary-ending");
       const totalWords = await page.evaluate(() => window.appController.spellingEngine.deck.words.length);
       assert.equal(totalWords, 18);
 
@@ -308,7 +308,7 @@ test(
       }
       let learnText = (await page.locator("#learn-progress-text").textContent()).trim();
       assert.equal(learnText, `Word ${totalWords} of ${totalWords}`);
-      assert.equal((await page.locator("#learn-word-display").textContent()).trim(), "SKULDUGGERY");
+      assert.equal((await page.locator("#learn-word-display").textContent()).trim(), "COMPLEMENTARY");
 
       for (let i = 1; i < totalWords; i += 1) {
         await page.locator("#btn-learn-prev").click();
